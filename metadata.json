@@ -1,0 +1,6 @@
+{
+  "name": "BenefitBridge AI",
+  "description": "AI-powered multilingual access to government schemes, explainable eligibility checks, document readiness, and verified digital services.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
